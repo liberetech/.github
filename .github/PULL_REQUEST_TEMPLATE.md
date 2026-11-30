@@ -8,16 +8,18 @@ Related to:
 <!-- What changed and why, one bullet per meaningful change, not per file. Focus on the impact, not the mechanism. -->
 - 
 
+<!--
+Screens: only when the PR changes a UI. If it does not, delete this whole comment.
+If it does, add the section below outside this comment:
+- Before: link the ticket's own "## Screens" section instead of repeating its screenshots.
+- After: the screenshots of the change, one row per screen, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
+
 ## Screens
 
-<!--
-Optional: only when the PR changes a UI. Delete the section otherwise.
-Before: link the ticket's own "## Screens" section instead of repeating its screenshots.
-After: the screenshots of the change, one row per screen, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
--->
 | Before | After |
 |---|---|
-|  | <img src="" width="400"> |
+| [Ticket screens](…) | <img src="…" width="400"> |
+-->
 
 ## Verification
 
