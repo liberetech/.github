@@ -8,10 +8,23 @@ assignees: ''
 
 ---
 
-## Background
-
-Add some context about the item(s) to be discovered.
-
 ## Goal
 
-Describe an approximate outcome of what this discovery should result in.
+What question(s) need to be answered?
+
+## Context
+
+Why is this investigation needed? What decisions depend on this?
+
+## Research Questions
+
+- Question 1
+- Question 2
+
+## Expected Outcomes
+
+What artifact or decision will result from this spike?
+
+## Time Box
+
+Maximum time allocated for this investigation.
