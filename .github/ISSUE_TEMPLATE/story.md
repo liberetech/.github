@@ -9,13 +9,15 @@ assignees: ''
 
 ## Involvement matrix
 
-> Pick one per cell. See [Product Framework — Involvement matrix](https://github.com/liberetech/engineering-handbook/blob/main/product-framework/README.md#involvement-matrix).
+> Pick one per cell. Involve who the problem needs, not who the process lists — when in doubt, involve. See [Product Framework — Involvement matrix](https://github.com/liberetech/engineering-handbook/blob/main/product-framework/README.md#involvement-matrix).
+
+<!-- Naming the person for a role is optional. When naming them, wrap the handle in backticks (`@handle`) so GitHub does not notify. -->
 
 | Role | Problem framing | Solution definition |
 |---|---|---|
-| **PM** | Leads / Participates / ACKs | Leads / Participates / ACKs |
+| **PM** | Leads / Participates / ACKs / Not involved | Leads / Participates / ACKs / Not involved |
 | **PD** | Participates / ACKs / Not involved | Leads / Participates / ACKs / Not involved |
-| **Eng** | Leads / Participates / ACKs | Leads / Participates / ACKs |
+| **Eng** | Leads / Participates / ACKs / Not involved | Leads / Participates / ACKs / Not involved |
 
 ---
 
@@ -41,9 +43,13 @@ assignees: ''
 
 > Remove roles marked "Not involved" in the matrix above.
 
-- [ ] PM — @name
-- [ ] PD — @name
-- [ ] Eng — @name
+<!-- ACKs never block. Get them async or in a call ("read the problem, I'll call you in 2h") — either way, tick them here. If moving forward without someone's ACK, say so explicitly: whose ACK is missing and why. -->
+
+<!-- Handles go in backticks (`@handle`) so GitHub does not notify. Leave blank if unknown; each role can turn it into a real mention themselves. -->
+
+- [ ] PM — `@handle`
+- [ ] PD — `@handle`
+- [ ] Eng — `@handle`
 
 ---
 
@@ -71,11 +77,30 @@ assignees: ''
 
 > Remove roles marked "Not involved" in the matrix above. After ACK, engineering moves the issue to `Ready`.
 
-- [ ] PM — @name
-- [ ] PD — @name
-- [ ] Eng — @name
+<!-- ACKs never block. Get them async or in a call ("read the problem, I'll call you in 2h") — either way, tick them here. If moving forward without someone's ACK, say so explicitly: whose ACK is missing and why. -->
+
+<!-- Handles go in backticks (`@handle`) so GitHub does not notify. Leave blank if unknown; each role can turn it into a real mention themselves. -->
+
+- [ ] PM — `@handle`
+- [ ] PD — `@handle`
+- [ ] Eng — `@handle`
 
 ---
+
+<!--
+Screens: only when the ticket changes a screen. If it does not, delete this whole comment.
+If it does, add the section below outside this comment:
+- What to capture, in the format the repo that owns the screen documents.
+- The screenshots of the screen as it is today, the "before" the change is reviewed against, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
+
+## Screens
+
+```
+What to capture
+```
+
+<img src="…" alt="state at width" width="400">
+-->
 
 ## Acceptance criteria
 

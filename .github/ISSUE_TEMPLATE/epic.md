@@ -14,9 +14,9 @@ assignees:
 
 | Role | Problem framing | Solution definition |
 |---|---|---|
-| **PM** | Leads / Participates / ACKs | Leads / Participates / ACKs |
+| **PM** | Leads / Participates / ACKs / Not involved | Leads / Participates / ACKs / Not involved |
 | **PD** | Participates / ACKs / Not involved | Leads / Participates / ACKs / Not involved |
-| **Eng** | Leads / Participates / ACKs | Leads / Participates / ACKs |
+| **Eng** | Leads / Participates / ACKs / Not involved | Leads / Participates / ACKs / Not involved |
 
 ## Context
 
@@ -29,6 +29,7 @@ The scope of the epic and any link to the project/initiative documentation
 - [ ] As a...
 
 [🏁 Milestone](https://github.com/liberetech/project-management/milestone/X)
+
 ### Added Value
 Value added after milestone is completed
 
@@ -42,6 +43,7 @@ If it is a progressive rollout we'll track what's been released too:
 - [ ] As a...
 
 [🏁 Milestone](https://github.com/liberetech/project-management/milestone/Y)
+
 ### Added Value
 
 ### Rollout plan
