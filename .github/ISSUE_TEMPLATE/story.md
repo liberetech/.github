@@ -87,16 +87,20 @@ assignees: ''
 
 ---
 
-## Screens
+<!--
+Screens: only when the ticket changes a screen. If it does not, delete this whole comment.
+If it does, add the section below outside this comment:
+- What to capture, in the format the repo that owns the screen documents.
+- The screenshots of the screen as it is today, the "before" the change is reviewed against, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
 
-<!-- Only when the ticket changes a screen; remove it otherwise. -->
-<!-- What to capture, in the format the repo that owns the screen documents, and the screenshots of the screen as it is today: the "before" the change is reviewed against. -->
+## Screens
 
 ```
 What to capture
 ```
 
-![state at width](./state-width.png)
+<img src="…" alt="state at width" width="400">
+-->
 
 ## Acceptance criteria
 
