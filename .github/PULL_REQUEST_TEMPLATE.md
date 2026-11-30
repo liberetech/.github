@@ -13,11 +13,11 @@ Related to:
 <!--
 Optional: only when the PR changes a UI. Delete the section otherwise.
 Before: link the ticket's own "## Screens" section instead of repeating its screenshots.
-After: the screenshots of the change.
+After: the screenshots of the change, one row per screen. The table keeps images from growing to full width.
 -->
-Before: 
-
-After:
+| Before | After |
+|---|---|
+|  |  |
 
 ## Verification
 
