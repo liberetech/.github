@@ -21,6 +21,19 @@ If it does, add the section below outside this comment:
 | [Ticket screens](…) | <img src="…" width="400"> |
 -->
 
+## How to test
+
+<!--
+Steps a reviewer follows to check the change on their machine.
+Setup: branch, the command that starts the app and its port, the gateways or port-forwards it needs, the feature flags to enable.
+Then one case per use case of the ticket: URL on that port (UI only), steps, expected result. A change without a UI gives the command to run and its expected output.
+-->
+### Setup
+
+- 
+
+### 1. 
+
 ## Verification
 
 <!--
