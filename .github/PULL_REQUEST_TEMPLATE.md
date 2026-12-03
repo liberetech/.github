@@ -41,3 +41,19 @@ Required. How the change was checked: tests run, staging steps, what a human sti
 Say who verified each step (claude or human), and never mark as verified a step that did not run.
 -->
 - 
+
+## Review focus
+
+<!--
+Required. Risk: low | medium | high. Look at: <the one or two places that deserve human eyes>.
+-->
+- 
+
+<!--
+Rollout: only when the change has deploy-time dependencies. If it has none, delete this whole comment.
+If it has, add the section below outside this comment, with what must be applied or deployed before merging or deploying this PR.
+
+## Rollout
+
+- 
+-->
