@@ -90,14 +90,18 @@ assignees: ''
 <!--
 Screens: only when the ticket changes a screen. If it does not, delete this whole comment.
 If it does, add the section below outside this comment:
-- What to capture, in the format the repo that owns the screen documents.
+- What to capture, in the format the repo that owns the screen documents, collapsed under <details> so only the screenshots show.
 - The screenshots of the screen as it is today, the "before" the change is reviewed against, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
 
 ## Screens
 
+<details><summary>Capture plan</summary>
+
 ```
 What to capture
 ```
+
+</details>
 
 <img src="…" alt="state at width" width="400">
 -->
