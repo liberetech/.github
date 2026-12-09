@@ -10,7 +10,7 @@ assignees:
 
 ## Involvement matrix
 
-> Overall involvement for this initiative. Individual stories may override. See [Product Framework — Involvement matrix](https://github.com/liberetech/engineering-handbook/blob/main/product-framework/README.md#involvement-matrix).
+> Overall involvement for this initiative. Individual stories may override. See [Product Framework — Involvement matrix](https://github.com/liberetech/product-development/blob/main/product-framework/README.md#involvement-matrix).
 
 | Role | Problem framing | Solution definition |
 |---|---|---|

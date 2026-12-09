@@ -9,7 +9,7 @@ assignees: ''
 
 ## Involvement matrix
 
-> Pick one per cell. Involve who the problem needs, not who the process lists — when in doubt, involve. See [Product Framework — Involvement matrix](https://github.com/liberetech/engineering-handbook/blob/main/product-framework/README.md#involvement-matrix).
+> Pick one per cell. Involve who the problem needs, not who the process lists — when in doubt, involve. See [Product Framework — Involvement matrix](https://github.com/liberetech/product-development/blob/main/product-framework/README.md#involvement-matrix).
 
 <!-- Naming the person for a role is optional. When naming them, wrap the handle in backticks (`@handle`) so GitHub does not notify. -->
 
