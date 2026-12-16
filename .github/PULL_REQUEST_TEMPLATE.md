@@ -12,13 +12,13 @@ Related to:
 Screens: only when the PR changes a UI. If it does not, delete this whole comment.
 If it does, add the section below outside this comment:
 - Before: link the ticket's own "## Screens" section instead of repeating its screenshots.
-- After: the screenshots of the change, one row per screen, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
+- After: the screenshots of the change, one row per screen, with the desktop and mobile captures in the same cell, as <img src="…" height="400"> instead of ![](…) so both sit at the same height.
 
 ## Screens
 
 | Before | After |
 |---|---|
-| [Ticket screens](…) | <img src="…" width="400"> |
+| [Ticket screens](…) | <img src="…" height="400"> <img src="…" height="400"> |
 -->
 
 ## How to test
