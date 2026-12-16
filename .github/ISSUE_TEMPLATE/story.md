@@ -91,7 +91,7 @@ assignees: ''
 Screens: when the ticket touches the code of a screen, even if the screen should look the same. If it touches no screen, delete this whole comment.
 If it does, add the section below outside this comment:
 - What to capture, in the format the repo that owns the screen documents, collapsed under <details> so only the screenshots show.
-- The screenshots of the screen as it is today, the "before" the change is reviewed against, as <img src="…" width="400"> instead of ![](…) so they do not grow to full width.
+- The screenshots of the screen as it is today, the "before" the change is reviewed against: one row per screen, with the desktop and mobile captures in the same cell, as <img src="…" height="400"> instead of ![](…) so both sit at the same height.
 
 ## Screens
 
@@ -103,7 +103,9 @@ What to capture
 
 </details>
 
-<img src="…" alt="state at width" width="400">
+| Screen | Before |
+|---|---|
+| Screen, state | <img src="…" alt="state at 1440px" height="400"> <img src="…" alt="state at 400px" height="400"> |
 -->
 
 ## Acceptance criteria
